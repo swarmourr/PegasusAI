@@ -1039,7 +1039,7 @@
             <a href="blog.html" class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Blog</a>
             <a href="publications.html" class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Research</a>
             <a href="teamsepa.html" class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Team</a>
-            <a href="press.html"   class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Press</a>
+            <a href="#press"       class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Press</a>
         </nav>
 
         <!-- Hamburger (mobile only) -->
@@ -1074,7 +1074,7 @@
             <a href="blog.html" onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Blog</a>
             <a href="publications.html" onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Research</a>
             <a href="teamsepa.html" onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Team</a>
-            <a href="press.html"    onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Press</a>
+            <a href="#press"        onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Press</a>
         </nav>
     </div>
 
@@ -1445,8 +1445,8 @@
 
             <div class="flex items-end justify-between gap-4 mb-8">
                 <h2 class="text-3xl font-black tracking-tighter text-white">Press &amp; Media Coverage</h2>
-                <a href="press.html" class="shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-sky-400 transition-colors">
-                    View all <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                <a href="press.html" class="shrink-0 inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 text-slate-300 text-xs font-semibold hover:border-sky-500/40 hover:text-sky-400 hover:bg-sky-500/[0.06] transition-all duration-200">
+                    View all coverage <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
                 </a>
             </div>
 
@@ -1676,7 +1676,7 @@
         // Scroll spy — highlight active nav section
         (function () {
             const navLinks = document.querySelectorAll('#main-nav .nav-link');
-            const sectionIds = ['about', 'tech', 'studio'];
+            const sectionIds = ['about', 'tech', 'studio', 'press'];
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
