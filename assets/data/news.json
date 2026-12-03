@@ -1,0 +1,52 @@
+[
+  {
+    "publisher": "USC Viterbi School of Engineering",
+    "date": "2026-11-12",
+    "title": "PegasusAI Studio Helps AI Move from Writing Code to Doing Science",
+    "url": "https://viterbischool.usc.edu/news/2026/11/pegasusai-studio-helps-ai-move-from-writing-code-to-doing-science/",
+    "image": "https://viterbischool.usc.edu/wp-content/uploads/2026/11/Pegasus-Release_Hps.jpg",
+    "quote": "Studio connects AI to existing infrastructure rather than replacing it.",
+    "quote_attribution": "Ewa Deelman, USC ISI Principal Investigator",
+    "accent": "sky"
+  },
+  {
+    "publisher": "AzoAI",
+    "date": "2025-08-19",
+    "title": "AI Transforms Scientific Workflows With PegasusAI To Boost Discovery",
+    "url": "https://www.azoai.com/news/20250819/AI-Transforms-Scientific-Workflows-With-PegasusAI-To-Boost-Discovery.aspx",
+    "image": "https://www.azoai.com/images/news/ImageForNews_7417_17555771727383924.jpg",
+    "quote": "Advanced computing and AI should be available to everyone, not just experts with big teams and lots of resources.",
+    "quote_attribution": "Sai Swaminathan, Assistant Professor, UTK",
+    "accent": "violet"
+  },
+  {
+    "publisher": "EurekAlert",
+    "date": "2025-08-12",
+    "title": "$5 Million NSF Grant Powers AI Innovations in Nationwide Workflow Management",
+    "url": "https://www.eurekalert.org/news-releases/1095107",
+    "image": "",
+    "quote": "PegasusAI will enhance automation and reliability for data-intensive scientific workflows, transforming how researchers engage with advanced computing systems.",
+    "quote_attribution": "Ewa Deelman, Research Professor, USC",
+    "accent": "emerald"
+  },
+  {
+    "publisher": "UTK Electrical Engineering & Computer Science",
+    "date": "2025-08-12",
+    "title": "$5M NSF Grant Powers AI Innovations in Nationwide Workflow Management",
+    "url": "https://eecs.utk.edu/nsf-grant-powers-ai-innovations-in-nationwide-workflow-management/",
+    "image": "https://eecs.utk.edu/wp-content/uploads/sites/10/2025/08/Taufer-and-Swaminathan.jpg",
+    "quote": "Researchers face tremendous complexity in managing their increasingly sophisticated workflows across the computing continuum.",
+    "quote_attribution": "Michela Taufer, Dongarra Professor, UTK",
+    "accent": "amber"
+  },
+  {
+    "publisher": "RENCI",
+    "date": "2025-08-12",
+    "title": "Universities Unite to Advance AI-Driven Workflow Management on Modern Cyberinfrastructure",
+    "url": "https://renci.org/news/universities-unite-to-advance-ai-driven-workflow-management-on-modern-cyberinfrastructure/",
+    "image": "",
+    "quote": "PegasusAI is, at its core, a community-driven project focused on reliability, transparency, and smooth recovery from setbacks.",
+    "quote_attribution": "Michela Taufer, Dongarra Professor, UTK",
+    "accent": "rose"
+  }
+]

@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/image.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/image.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/image.png">
+    <meta name="theme-color" content="#0b162b">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;900&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@0.525.0/dist/umd/lucide.min.js"></script>
+    <title>Pegasus AI | Press & Media Coverage</title>
+    <meta name="description" content="Press coverage and media mentions of PegasusAI Studio — the NSF-funded AI-driven scientific workflow management system from USC ISI.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://swarmourr.github.io/PegasusAI/press.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://swarmourr.github.io/PegasusAI/press.html">
+    <meta property="og:title" content="Pegasus AI | Press & Media Coverage">
+    <meta property="og:description" content="Press coverage and media mentions of PegasusAI Studio.">
+    <meta property="og:image" content="https://swarmourr.github.io/PegasusAI/assets/img/image1.png">
+    <style>
+        :root {
+            --bg-main: #0b162b; --bg-card: rgba(0,0,0,0.03);
+            --border-color: rgba(255,255,255,0.08); --text-main: #f8fafc;
+            --text-muted: #38bdf8; --header-bg: #0b162b; --accent: #38bdf8;
+        }
+        body.light-mode {
+            --bg-main: #ffffff; --bg-card: rgba(15,23,42,0.03);
+            --border-color: #e6eef8; --text-main: #0f172a;
+            --text-muted: #475569; --header-bg: rgba(255,255,255,0.95); --accent: #0ea5e9;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Outfit',sans-serif; background-color:var(--bg-main); color:var(--text-main); transition:background-color 0.5s ease,color 0.5s ease; scroll-behavior:smooth; overflow-x:hidden; }
+        .mono { font-family:'JetBrains Mono',monospace; }
+        section { padding:96px 0 80px; }
+        section[id] { scroll-margin-top:80px; }
+        header { position:fixed; top:0; width:100%; height:80px; z-index:1000; display:flex; align-items:center; padding:0 clamp(1.5rem,4%,3rem); transition:height 0.3s ease,background 0.3s ease,box-shadow 0.3s ease; }
+        body:not(.light-mode) header { background:rgba(11,22,43,0.8); backdrop-filter:blur(20px); border-bottom:1px solid rgba(56,189,248,0.07); }
+        header.header-scrolled { height:68px; }
+        body:not(.light-mode) header.header-scrolled { background:rgba(11,22,43,0.96); border-bottom-color:rgba(56,189,248,0.13); box-shadow:0 4px 24px rgba(0,0,0,0.25); }
+        body.light-mode header { background:rgba(255,255,255,0.9); backdrop-filter:blur(20px); border-bottom:1px solid var(--border-color); box-shadow:0 1px 12px rgba(2,6,23,0.05); }
+        body.light-mode header.header-scrolled { background:rgba(255,255,255,0.98); box-shadow:0 2px 20px rgba(2,6,23,0.08); }
+        nav a { color:var(--text-muted); font-size:13px; font-weight:600; transition:color 0.2s ease,background 0.2s ease; }
+        nav a:hover { color:var(--text-main); }
+        .nav-link { position:relative; }
+        .nav-link.active { color:#38bdf8 !important; background:rgba(56,189,248,0.1); border-radius:8px; }
+        body.light-mode .nav-link.active { color:var(--accent) !important; background:rgba(14,165,233,0.08); }
+        body:not(.light-mode) #main-nav .nav-link { color:#94a3b8; }
+        body:not(.light-mode) #main-nav .nav-link:hover { color:#f8fafc; }
+        body.light-mode nav a { color:var(--text-muted); font-weight:700; }
+        body.light-mode nav a:hover, body.light-mode nav a.active { color:var(--accent); }
+        @media (max-width:768px) { header { height:80px; padding:0 1rem; } #main-nav { display:none; } #hamburger { display:flex !important; } }
+        .light-logo-img { display:none !important; }
+        .dark-logo-img { display:block !important; filter:brightness(1.1) drop-shadow(0 0 12px rgba(56,189,248,0.3)); }
+        body.light-mode .dark-logo-img { display:none !important; }
+        body.light-mode .light-logo-img { display:block !important; filter:drop-shadow(0 2px 8px rgba(0,0,0,0.05)); }
+        body.light-mode .bg-slate-950 { background-color:var(--bg-main) !important; }
+        body.light-mode .bg-slate-900 { background-color:rgba(15,23,42,0.03) !important; }
+        body.light-mode .text-white { color:var(--text-main) !important; }
+        body.light-mode .text-slate-300, body.light-mode .text-slate-400, body.light-mode .text-slate-500, body.light-mode .text-slate-600 { color:var(--text-muted) !important; }
+        body.light-mode .border-white\/5, body.light-mode .border-white\/8 { border-color:rgba(2,6,23,0.07) !important; }
+        body.light-mode .text-sky-500, body.light-mode .text-sky-400 { color:var(--accent) !important; }
+        body.light-mode .inline-flex.bg-sky-500\/10 { background-color:rgba(14,165,233,0.06) !important; border-color:rgba(14,165,233,0.12) !important; color:var(--accent) !important; }
+        body.light-mode .mono { color:var(--text-muted) !important; }
+        footer { background-color:var(--bg-main) !important; }
+        .footer-link { font-size:13px; color:#64748b; transition:color 0.2s ease,padding-left 0.2s ease; display:block; padding:1px 0; }
+        .footer-link:hover { color:#f8fafc; padding-left:4px; }
+        body.light-mode .footer-link { color:#94a3b8; }
+        body.light-mode .footer-link:hover { color:#0f172a; }
+        #scroll-progress { position:fixed; top:0; left:0; height:3px; width:0%; background:linear-gradient(to right,#38bdf8,#818cf8,#38bdf8); background-size:200% 100%; animation:shimmer 2s linear infinite; z-index:10000; transition:width 0.1s linear; }
+        @keyframes shimmer { to { background-position:-200% 0; } }
+        @keyframes pulse { 0%,100%{opacity:1}50%{opacity:0.5} }
+        #back-to-top { position:fixed; bottom:8.5rem; right:2.5rem; z-index:9998; width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer; background:var(--bg-card); backdrop-filter:blur(12px); border:1px solid var(--border-color); color:var(--text-muted); opacity:0; transform:translateY(16px); transition:all 0.3s ease; pointer-events:none; }
+        #back-to-top.visible { opacity:1; transform:translateY(0); pointer-events:auto; }
+        #back-to-top:hover { border-color:#38bdf8; box-shadow:0 0 20px rgba(56,189,248,0.25); color:#38bdf8; }
+        .theme-toggle { position:fixed; bottom:2.5rem; right:2.5rem; z-index:9999; width:72px; height:72px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer; background:var(--bg-card); backdrop-filter:blur(12px); border:2px solid var(--border-color); box-shadow:0 12px 30px rgba(0,0,0,0.3); transition:all 0.4s cubic-bezier(0.175,0.885,0.32,1.275); overflow:hidden; }
+        .theme-toggle:hover { transform:scale(1.1) rotate(15deg); border-color:var(--accent); box-shadow:0 0 25px rgba(56,189,248,0.4); }
+        .theme-toggle .icon-wrapper { position:relative; width:32px; height:32px; }
+        .theme-toggle .sun-icon, .theme-toggle .moon-icon { position:absolute; top:0; left:0; width:100%; height:100%; transition:all 0.5s ease; }
+        body:not(.light-mode) .moon-icon { transform:translateY(40px) scale(0); opacity:0; }
+        body:not(.light-mode) .sun-icon { transform:translateY(0) scale(1); opacity:1; }
+        body.light-mode .sun-icon { transform:translateY(-40px) scale(0); opacity:0; }
+        body.light-mode .moon-icon { transform:translateY(0) scale(1); opacity:1; }
+        .fade-in { opacity:0; transform:translateY(28px); transition:opacity 0.65s ease,transform 0.65s ease; }
+        .fade-in.visible { opacity:1; transform:translateY(0); }
+
+        /* News card hover handled via inline JS for dynamic accent colors */
+        .news-card { transition:border-color 0.25s ease, background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease; }
+        .news-card:hover { transform:translateY(-3px); box-shadow:0 16px 48px rgba(0,0,0,0.3); }
+    </style>
+</head>
+
+<body>
+    <div id="scroll-progress"></div>
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-sky-500 focus:text-white focus:rounded-lg focus:font-bold">Skip to content</a>
+
+    <!-- Header -->
+    <header id="main-header">
+        <a href="index.html" class="flex items-center gap-3 shrink-0" style="text-decoration:none">
+            <div class="dark-logo-img shrink-0 overflow-hidden" style="width:46px;height:46px">
+                <img src="assets/img/image1.png" alt="Pegasus AI" style="width:46px;height:62px;object-fit:cover;object-position:top center;display:block;filter:brightness(1.1) drop-shadow(0 0 8px rgba(56,189,248,0.35))">
+            </div>
+            <div class="light-logo-img shrink-0 overflow-hidden" style="width:46px;height:46px">
+                <img src="assets/img/image.png" alt="Pegasus AI" style="width:46px;height:62px;object-fit:cover;object-position:top center;display:block">
+            </div>
+            <div class="flex flex-col leading-none">
+                <span class="text-[22px] font-extrabold tracking-tight" style="color:var(--text-main)">Pegasus <span class="text-sky-400">AI</span></span>
+                <span class="mono text-[8px] tracking-[0.35em] text-sky-400/50 mt-0.5 uppercase">Next-Gen Workflows</span>
+            </div>
+        </a>
+        <nav id="main-nav" class="ml-auto flex items-center gap-1">
+            <a href="index.html#about"   class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">About</a>
+            <a href="index.html#tech"    class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Tech</a>
+            <a href="studio.html"        class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Studio</a>
+            <a href="blog.html"          class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Blog</a>
+            <a href="publications.html"  class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Research</a>
+            <a href="teamsepa.html"      class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Team</a>
+            <a href="press.html"         class="nav-link active px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Press</a>
+        </nav>
+        <button id="hamburger" onclick="toggleMobileMenu()" aria-label="Menu"
+            class="ml-auto hidden flex-col gap-[5px] p-2 cursor-pointer text-slate-400 hover:text-white transition-colors">
+            <span class="block w-5 h-[1.5px] bg-current rounded-full"></span>
+            <span class="block w-5 h-[1.5px] bg-current rounded-full"></span>
+            <span class="block w-3.5 h-[1.5px] bg-current rounded-full"></span>
+        </button>
+    </header>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="fixed inset-0 z-[999] hidden flex-col items-center justify-center gap-6"
+        style="background:rgba(2,6,23,0.97);backdrop-filter:blur(20px);">
+        <button onclick="toggleMobileMenu()" class="absolute top-5 right-5 p-2 rounded-xl text-slate-400 hover:text-white hover:bg-white/5 transition-all">
+            <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+        <nav class="flex flex-col items-center gap-1 w-full max-w-xs px-4">
+            <a href="index.html#about"  onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">About</a>
+            <a href="index.html#tech"   onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Tech</a>
+            <a href="studio.html"       onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Studio</a>
+            <a href="blog.html"         onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Blog</a>
+            <a href="publications.html" onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Research</a>
+            <a href="teamsepa.html"     onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Team</a>
+            <a href="press.html"        onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-sky-400 bg-sky-500/10 transition-all">Press</a>
+        </nav>
+    </div>
+
+    <main id="main-content" style="padding-top:80px">
+
+        <!-- ══ HERO ══════════════════════════════════════════════════════════ -->
+        <section class="relative overflow-hidden" style="padding:8rem 0 5rem;text-align:center">
+            <!-- Background -->
+            <div style="position:absolute;inset:0;pointer-events:none;overflow:hidden">
+                <div style="position:absolute;top:-200px;left:-100px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,0.10) 0%,transparent 70%);filter:blur(90px)"></div>
+                <div style="position:absolute;top:-60px;right:-80px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(139,92,246,0.07) 0%,transparent 70%);filter:blur(80px)"></div>
+                <div style="position:absolute;inset:0;background-image:radial-gradient(rgba(56,189,248,0.045) 1px,transparent 1px);background-size:28px 28px"></div>
+            </div>
+            <div class="relative max-w-3xl mx-auto px-6" style="z-index:1">
+                <!-- Badge -->
+                <div class="fade-in" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.375rem 1rem;border-radius:999px;border:1px solid rgba(56,189,248,0.22);background:rgba(56,189,248,0.07);color:#38bdf8;font-size:0.6875rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;margin-bottom:1.75rem">
+                    <i data-lucide="newspaper" style="width:12px;height:12px"></i>
+                    Media Coverage
+                </div>
+                <h1 class="fade-in text-white" style="font-size:clamp(2.8rem,8vw,5.5rem);font-weight:900;letter-spacing:-0.04em;line-height:0.95;margin-bottom:1.25rem;animation-delay:0.08s">
+                    In the <span class="text-sky-500 italic">News</span>
+                </h1>
+                <p class="fade-in text-slate-400" style="font-size:1.05rem;max-width:34rem;margin:0 auto 0;line-height:1.75;animation-delay:0.15s">
+                    Press coverage, media mentions, and feature articles about PegasusAI Studio and the team behind it.
+                </p>
+            </div>
+        </section>
+
+        <!-- ══ NEWS GRID ══════════════════════════════════════════════════════ -->
+        <section class="bg-slate-950 border-t border-white/5" style="padding:4rem 0 6rem">
+            <div class="max-w-7xl mx-auto px-6">
+
+                <!-- Count line -->
+                <div class="flex items-center gap-4 mb-10">
+                    <span style="flex:1;height:1px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.07))"></span>
+                    <span id="news-count" class="mono text-[10px] font-bold tracking-[0.22em] uppercase text-sky-400">Loading…</span>
+                    <span style="flex:1;height:1px;background:linear-gradient(to left,transparent,rgba(255,255,255,0.07))"></span>
+                </div>
+
+                <!-- Grid -->
+                <div id="news-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+                <!-- Empty state -->
+                <div id="news-empty" class="hidden text-center py-24 text-slate-600 text-sm">
+                    No press items yet. Add entries to <span class="mono text-xs">assets/data/news.json</span>.
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ══ MEDIA CONTACT ══════════════════════════════════════════════════ -->
+        <section class="border-t border-white/5" style="padding:5rem 0">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+                    <!-- Left: heading -->
+                    <div class="fade-in">
+                        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-[10px] font-bold tracking-[0.2em] uppercase mb-6">
+                            <i data-lucide="mail" class="w-3 h-3"></i> Media Inquiries
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-black tracking-tight text-white leading-tight mb-4">
+                            Press contact
+                        </h2>
+                        <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
+                            For interview requests, media kits, or editorial questions about PegasusAI Studio, reach out to the team at USC ISI.
+                        </p>
+                    </div>
+
+                    <!-- Right: contact cards -->
+                    <div class="fade-in grid sm:grid-cols-2 gap-4">
+                        <a href="mailto:pegasus-support@isi.edu?subject=Press%20Inquiry"
+                           class="flex flex-col gap-3 p-5 rounded-2xl border border-white/8 hover:border-sky-500/30 hover:bg-sky-500/[0.03] transition-all duration-300 group">
+                            <div class="w-9 h-9 rounded-xl bg-sky-500/10 flex items-center justify-center">
+                                <i data-lucide="mail" class="w-4 h-4 text-sky-400"></i>
+                            </div>
+                            <div>
+                                <p class="mono text-[9px] tracking-[0.2em] uppercase text-slate-600 mb-1">Email</p>
+                                <p class="text-sm font-semibold text-white group-hover:text-sky-300 transition-colors">pegasus-support@isi.edu</p>
+                            </div>
+                        </a>
+
+                        <div class="flex flex-col gap-3 p-5 rounded-2xl border border-white/8">
+                            <div class="w-9 h-9 rounded-xl bg-violet-500/10 flex items-center justify-center">
+                                <i data-lucide="building-2" class="w-4 h-4 text-violet-400"></i>
+                            </div>
+                            <div>
+                                <p class="mono text-[9px] tracking-[0.2em] uppercase text-slate-600 mb-1">Institution</p>
+                                <p class="text-sm font-semibold text-white">USC Information Sciences Institute</p>
+                                <p class="text-xs text-slate-500 mt-0.5">Marina del Rey, CA</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col gap-3 p-5 rounded-2xl border border-white/8">
+                            <div class="w-9 h-9 rounded-xl bg-emerald-500/10 flex items-center justify-center">
+                                <i data-lucide="users" class="w-4 h-4 text-emerald-400"></i>
+                            </div>
+                            <div>
+                                <p class="mono text-[9px] tracking-[0.2em] uppercase text-slate-600 mb-1">Collaborators</p>
+                                <p class="text-sm font-semibold text-white">USC · UTK · RENCI · UMass</p>
+                            </div>
+                        </div>
+
+                        <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2513101" target="_blank" rel="noopener noreferrer"
+                           class="flex flex-col gap-3 p-5 rounded-2xl border border-white/8 hover:border-emerald-500/30 hover:bg-emerald-500/[0.03] transition-all duration-300 group">
+                            <div class="w-9 h-9 rounded-xl bg-emerald-500/10 flex items-center justify-center">
+                                <img src="assets/img/nsf.png" alt="NSF" class="w-5 h-5 opacity-60 group-hover:opacity-100 transition-opacity">
+                            </div>
+                            <div>
+                                <p class="mono text-[9px] tracking-[0.2em] uppercase text-slate-600 mb-1">Funding</p>
+                                <p class="text-sm font-semibold text-white group-hover:text-emerald-300 transition-colors">NSF Award #2513101</p>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ══ FOOTER ══════════════════════════════════════════════════════════ -->
+    <footer id="contact" class="relative bg-slate-950 border-t border-white/5 overflow-hidden">
+
+        <div class="absolute inset-0 pointer-events-none">
+            <div style="position:absolute;bottom:-120px;left:10%;width:600px;height:400px;background:radial-gradient(ellipse,rgba(56,189,248,0.06) 0%,transparent 70%);border-radius:50%"></div>
+            <div style="position:absolute;bottom:-80px;right:5%;width:400px;height:300px;background:radial-gradient(ellipse,rgba(139,92,246,0.05) 0%,transparent 70%);border-radius:50%"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-6 pt-8 pb-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-10">
+
+                <div class="col-span-2 md:col-span-1 flex flex-col gap-5">
+                    <div class="flex items-center gap-3">
+                        <div class="shrink-0 overflow-hidden" style="width:34px;height:34px">
+                            <img src="assets/img/image1.png" alt="Pegasus AI" class="dark-logo-img" style="width:34px;height:46px;object-fit:cover;object-position:top center;filter:brightness(1.1) drop-shadow(0 0 8px rgba(56,189,248,0.3))">
+                            <img src="assets/img/image.png" alt="Pegasus AI" class="light-logo-img" style="width:34px;height:46px;object-fit:cover;object-position:top center">
+                        </div>
+                        <div class="flex flex-col leading-none">
+                            <span class="text-[15px] font-extrabold tracking-tight text-white">Pegasus <span class="text-sky-400">AI</span></span>
+                            <span class="mono text-[7px] tracking-[0.3em] text-sky-400/50 mt-0.5 uppercase">Next-Gen Workflows</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 text-xs leading-relaxed">NSF-funded AI-driven scientific workflow management for HPC and cloud infrastructure.</p>
+                    <div class="flex items-center gap-2">
+                        <a href="https://github.com/pegasus-isi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+                            class="w-8 h-8 flex items-center justify-center rounded-lg border border-white/8 text-slate-600 hover:text-white hover:border-white/20 transition-all">
+                            <i data-lucide="github" class="w-3.5 h-3.5"></i>
+                        </a>
+                        <a href="mailto:pegasus-support@isi.edu" aria-label="Email"
+                            class="w-8 h-8 flex items-center justify-center rounded-lg border border-white/8 text-slate-600 hover:text-sky-400 hover:border-sky-500/30 transition-all">
+                            <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+                        </a>
+                        <a href="https://pegasus.isi.edu" target="_blank" rel="noopener noreferrer" aria-label="Website"
+                            class="w-8 h-8 flex items-center justify-center rounded-lg border border-white/8 text-slate-600 hover:text-white hover:border-white/20 transition-all">
+                            <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-4">
+                    <p class="mono text-[9px] tracking-[0.2em] uppercase text-slate-500 font-bold">Navigate</p>
+                    <div class="flex flex-col gap-2">
+                        <a href="index.html#about"  class="footer-link">About</a>
+                        <a href="studio.html"       class="footer-link">Studio</a>
+                        <a href="publications.html" class="footer-link">Research</a>
+                        <a href="teamsepa.html"     class="footer-link">Team</a>
+                        <a href="blog.html"         class="footer-link">Blog</a>
+                        <a href="press.html"        class="footer-link text-sky-400/80 hover:text-sky-400">Press ↗</a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-4">
+                    <p class="mono text-[9px] tracking-[0.2em] uppercase text-slate-500 font-bold">Resources</p>
+                    <div class="flex flex-col gap-2">
+                        <a href="https://pegasus.isi.edu" target="_blank" rel="noopener noreferrer" class="footer-link">Pegasus WMS ↗</a>
+                        <a href="https://pegasus.isi.edu/documentation" target="_blank" rel="noopener noreferrer" class="footer-link">Documentation ↗</a>
+                        <a href="https://github.com/pegasus-isi" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub ↗</a>
+                        <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2513101" target="_blank" rel="noopener noreferrer" class="footer-link">NSF Award ↗</a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-4">
+                    <p class="mono text-[9px] tracking-[0.2em] uppercase text-slate-500 font-bold">Contact</p>
+                    <div class="flex flex-col gap-3">
+                        <div>
+                            <p class="mono text-[8px] tracking-widest text-slate-600 uppercase mb-1">Email</p>
+                            <a href="mailto:pegasus-support@isi.edu" class="text-sm text-slate-300 hover:text-sky-400 transition-colors font-medium">pegasus-support@isi.edu</a>
+                        </div>
+                        <div>
+                            <p class="mono text-[8px] tracking-widest text-slate-600 uppercase mb-1">Institution</p>
+                            <p class="text-xs text-slate-500 leading-relaxed">USC Information Sciences<br>Institute, Marina del Rey CA</p>
+                        </div>
+                        <div>
+                            <p class="mono text-[8px] tracking-widest text-slate-600 uppercase mb-1">Collaborators</p>
+                            <p class="text-xs text-slate-500 leading-relaxed">UTK · RENCI<br>UMass Amherst</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="relative border-t border-white/5">
+            <div class="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="mono text-[9px] tracking-widest uppercase text-slate-700">
+                    © 2026 Pegasus AI · USC Information Sciences Institute · NSF Award #2513101
+                </p>
+                <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2513101" target="_blank" rel="noopener noreferrer"
+                    class="flex items-center gap-2.5 opacity-40 hover:opacity-80 transition-opacity">
+                    <img src="assets/img/nsf.png" alt="NSF" width="20" height="20" loading="lazy">
+                    <span class="mono text-[8px] tracking-widest uppercase text-slate-400">Funded by NSF · <span class="text-sky-400">#2513101</span></span>
+                </a>
+            </div>
+        </div>
+
+    </footer>
+
+    <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+        <i data-lucide="chevron-up" class="w-5 h-5"></i>
+    </button>
+    <button onclick="toggleTheme()" class="theme-toggle" aria-label="Switch Theme">
+        <div class="icon-wrapper">
+            <svg class="sun-icon text-yellow-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="moon-icon text-sky-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+        </div>
+    </button>
+
+    <script>
+        // ── Fallback data (mirrors news.json) ────────────────────────────────
+        const _NEWS_FB = [
+            { publisher:'USC Viterbi School of Engineering',             date:'2026-11-12', title:'PegasusAI Studio Helps AI Move from Writing Code to Doing Science',                         url:'https://viterbischool.usc.edu/news/2026/11/pegasusai-studio-helps-ai-move-from-writing-code-to-doing-science/',                                                               image:'https://viterbischool.usc.edu/wp-content/uploads/2026/11/Pegasus-Release_Hps.jpg',          quote:'Studio connects AI to existing infrastructure rather than replacing it.',                                                                       quote_attribution:'Ewa Deelman, USC ISI Principal Investigator',  accent:'sky'     },
+            { publisher:'AzoAI',                                         date:'2025-08-19', title:'AI Transforms Scientific Workflows With PegasusAI To Boost Discovery',                     url:'https://www.azoai.com/news/20250819/AI-Transforms-Scientific-Workflows-With-PegasusAI-To-Boost-Discovery.aspx',                                                              image:'https://www.azoai.com/images/news/ImageForNews_7417_17555771727383924.jpg',                 quote:'Advanced computing and AI should be available to everyone, not just experts with big teams and lots of resources.',                             quote_attribution:'Sai Swaminathan, Assistant Professor, UTK',    accent:'violet'  },
+            { publisher:'EurekAlert',                                    date:'2025-08-12', title:'$5 Million NSF Grant Powers AI Innovations in Nationwide Workflow Management',              url:'https://www.eurekalert.org/news-releases/1095107',                                                                                                                              image:'',                                                                                          quote:'PegasusAI will enhance automation and reliability for data-intensive scientific workflows, transforming how researchers engage with advanced computing systems.', quote_attribution:'Ewa Deelman, Research Professor, USC',         accent:'emerald' },
+            { publisher:'UTK Electrical Engineering & Computer Science', date:'2025-08-12', title:'$5M NSF Grant Powers AI Innovations in Nationwide Workflow Management',                    url:'https://eecs.utk.edu/nsf-grant-powers-ai-innovations-in-nationwide-workflow-management/',                                                                                      image:'https://eecs.utk.edu/wp-content/uploads/sites/10/2025/08/Taufer-and-Swaminathan.jpg',      quote:'Researchers face tremendous complexity in managing their increasingly sophisticated workflows across the computing continuum.',                  quote_attribution:'Michela Taufer, Dongarra Professor, UTK',      accent:'amber'   },
+            { publisher:'RENCI',                                         date:'2025-08-12', title:'Universities Unite to Advance AI-Driven Workflow Management on Modern Cyberinfrastructure', url:'https://renci.org/news/universities-unite-to-advance-ai-driven-workflow-management-on-modern-cyberinfrastructure/',                                                            image:'',                                                                                          quote:'PegasusAI is, at its core, a community-driven project focused on reliability, transparency, and smooth recovery from setbacks.',                quote_attribution:'Michela Taufer, Dongarra Professor, UTK',      accent:'rose'    }
+        ];
+
+        // ── Accent palette ────────────────────────────────────────────────────
+        const ACCENT = {
+            sky:    { border:'rgba(56,189,248,0.3)',  bg:'rgba(56,189,248,0.04)',  text:'#38bdf8', bq:'rgba(56,189,248,0.4)',  glow:'rgba(56,189,248,0.18)'  },
+            emerald:{ border:'rgba(52,211,153,0.3)',  bg:'rgba(52,211,153,0.04)',  text:'#34d399', bq:'rgba(52,211,153,0.4)',  glow:'rgba(52,211,153,0.18)'  },
+            violet: { border:'rgba(139,92,246,0.3)',  bg:'rgba(139,92,246,0.04)',  text:'#a78bfa', bq:'rgba(139,92,246,0.4)',  glow:'rgba(139,92,246,0.18)'  },
+            amber:  { border:'rgba(251,191,36,0.3)',  bg:'rgba(251,191,36,0.04)',  text:'#fbbf24', bq:'rgba(251,191,36,0.4)',  glow:'rgba(251,191,36,0.18)'  },
+            rose:   { border:'rgba(251,113,133,0.3)', bg:'rgba(251,113,133,0.04)', text:'#fb7185', bq:'rgba(251,113,133,0.4)', glow:'rgba(251,113,133,0.18)' },
+        };
+
+        function formatDate(iso) {
+            return new Date(iso + 'T00:00:00').toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
+        }
+
+        function renderNews(items) {
+            const grid  = document.getElementById('news-grid');
+            const count = document.getElementById('news-count');
+            const empty = document.getElementById('news-empty');
+            if (!grid) return;
+
+            if (!items || items.length === 0) {
+                grid.classList.add('hidden');
+                empty.classList.remove('hidden');
+                if (count) count.textContent = '0 items';
+                return;
+            }
+
+            if (count) count.textContent = items.length + (items.length === 1 ? ' item' : ' items');
+
+            grid.innerHTML = items.map((item, i) => {
+                const ac = ACCENT[item.accent] || ACCENT.sky;
+                const imgSrc = item.image || 'assets/img/image1.png';
+                const imgFit = item.image ? 'object-fit:cover' : 'object-fit:contain;padding:1.5rem';
+                const imgBg  = item.image ? '' : `background:radial-gradient(ellipse at center, ${ac.glow} 0%, transparent 65%), #0b162b`;
+                const img = `<div class="rounded-xl overflow-hidden mb-4" style="height:200px;${imgBg}">
+                                 <img src="${imgSrc}" alt="" style="width:100%;height:100%;${imgFit}" loading="lazy">
+                             </div>`;
+                const quote = item.quote
+                    ? `<blockquote style="border-left:2px solid ${ac.bq};padding-left:1rem;margin-top:0.25rem" class="text-slate-400 text-sm italic leading-relaxed">
+                           "${item.quote}"
+                           <footer class="mt-1 not-italic text-xs text-slate-600">— ${item.quote_attribution || ''}</footer>
+                       </blockquote>`
+                    : '';
+                return `
+                <a href="${item.url}" target="_blank" rel="noopener noreferrer"
+                   class="news-card fade-in flex flex-col gap-4 p-6 rounded-2xl border"
+                   style="border-color:rgba(255,255,255,0.08);animation-delay:${i * 0.07}s"
+                   onmouseenter="this.style.borderColor='${ac.border}';this.style.background='${ac.bg}'"
+                   onmouseleave="this.style.borderColor='rgba(255,255,255,0.08)';this.style.background=''">
+                    ${img}
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <span class="mono text-[9px] tracking-[0.25em] uppercase font-bold" style="color:${ac.text}">${item.publisher}</span>
+                        <span class="text-slate-700">·</span>
+                        <span class="mono text-[9px] text-slate-600">${formatDate(item.date)}</span>
+                    </div>
+                    <h2 class="text-base font-bold text-white leading-snug">${item.title}</h2>
+                    ${quote}
+                    <div class="flex items-center gap-1.5 text-xs font-semibold mt-auto" style="color:${ac.text}">
+                        Read the Article <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                    </div>
+                </a>`;
+            }).join('');
+
+            lucide.createIcons();
+
+            // Trigger fade-in observer for newly added cards
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+            }, { threshold: 0.08 });
+            grid.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+        }
+
+        // ── Boilerplate ───────────────────────────────────────────────────────
+        function toggleMobileMenu() {
+            const m = document.getElementById('mobile-menu');
+            m.classList.toggle('hidden');
+            m.classList.toggle('flex');
+        }
+        function applyTheme(mode) {
+            document.body.classList.toggle('light-mode', mode === 'light');
+            localStorage.setItem('theme', mode);
+        }
+        function toggleTheme() {
+            applyTheme(document.body.classList.contains('light-mode') ? 'dark' : 'light');
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const saved = localStorage.getItem('theme');
+            applyTheme(saved === 'light' || saved === 'dark' ? saved : 'light');
+            lucide.createIcons({ attrs: { 'stroke-width': 1.5 } });
+
+            // Scroll utilities
+            const bar = document.getElementById('scroll-progress');
+            const btn = document.getElementById('back-to-top');
+            const hdr = document.getElementById('main-header');
+            window.addEventListener('scroll', () => {
+                const s = document.documentElement.scrollTop;
+                const t = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                if (bar) bar.style.width = (s / t * 100) + '%';
+                if (btn) btn.classList.toggle('visible', s > 400);
+                if (hdr) hdr.classList.toggle('header-scrolled', s > 60);
+            }, { passive: true });
+
+            // Fade-in for static elements
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+            }, { threshold: 0.08 });
+            document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+            // Load news
+            fetch('assets/data/news.json?v=1')
+                .then(r => r.json())
+                .then(renderNews)
+                .catch(() => renderNews(_NEWS_FB));
+        });
+    </script>
+</body>
+
+</html>
