@@ -1,5 +1,17 @@
 [
   {
+    "id": "frontier-model-eval-2611.31480",
+    "title": "Evaluating Frontier-Model Agent Skills with Open-Weight Models in a Science Gateway",
+    "authors": ["Komal Thareja", "Mats Rynge", "Anirban Mandal", "Ewa Deelman"],
+    "venue": "AGENT 2027",
+    "arxivId": "2611.31480",
+    "date": "2026-11-23",
+    "url": "https://arxiv.org/abs/2611.31480",
+    "abstract": "An evaluation framework for adapting AI agent skills from advanced commercial models to open-weight alternatives within the Pegasus workflow management system. The study assessed 21 open-weight models across 17 workflow tasks, finding performance parity among top models despite significant variation in response times. The best open-weight option achieved 0.76 accuracy compared to Claude's 0.82. The authors identify methodological challenges in agent evaluation within operational environments, demonstrating how evaluation failures can be mistaken for model failures, and derive five iterative improvements to initial skill specifications.",
+    "tags": ["AI Agents", "Open-Weight Models", "Scientific Workflows", "Evaluation"],
+    "status": "published"
+  },
+  {
     "id": "pegasusai-studio-2611.13309",
     "title": "PegasusAI Studio: Legible Cyberinfrastructure and Accountable AI Agents for Scientific Workflows",
     "authors": ["Komal Thareja", "Mats Rynge", "Berent Aldikacti", "Angelina Ju", "Ian Lumsden", "Anirban Mandal", "Rajiv Mayani", "Kin Wai Ng", "Hamza Safri", "Michael Stealey", "Sai Swaminathan", "Michela Taufer", "Karan Vahi", "Michael Zink", "Ewa Deelman"],
