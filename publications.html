@@ -180,6 +180,26 @@
             <script>
                 const _PAPERS_FB = [
                   {
+                    "id": "human-ai-interactions-2610.40006",
+                    "title": "Human–AI Interactions as First-Class Data: A Formal Interaction Model and Runtime for Explainable AI Collaboration",
+                    "authors": ["Michela Taufer", "Kin Ng", "Ian Lumsden", "Aashish Pandey", "Rajasi Gore", "Angelina Ju", "Sukanya Moudgalya", "Ewa Deelman", "Sai Swaminathan"],
+                    "venue": "arXiv", "arxivId": "2610.40006", "date": "2026-10-29",
+                    "url": "https://arxiv.org/abs/2610.40006",
+                    "abstract": "Proposes treating human-AI interactions as structured data rather than ephemeral exchanges. Introduces HAIDL (Human-AI Interaction Description Language), which captures computational context, user requests, prompt payloads, AI responses, feedback, and problem context as structured metadata. The team developed HAIDL-X, a middleware for JupyterLab that records interactions systematically and analyzes user behavior patterns such as engagement levels, learning personas, and error-handling approaches, enabling reproducible and queryable collaboration analysis.",
+                    "tags": ["Human-AI Interaction", "Explainable AI", "JupyterLab", "HAIDL"],
+                    "status": "published"
+                  },
+                  {
+                    "id": "frontier-model-eval-2611.31480",
+                    "title": "Evaluating Frontier-Model Agent Skills with Open-Weight Models in a Science Gateway",
+                    "authors": ["Komal Thareja", "Mats Rynge", "Anirban Mandal", "Ewa Deelman"],
+                    "venue": "AGENT 2027", "arxivId": "2611.31480", "date": "2026-11-23",
+                    "url": "https://arxiv.org/abs/2611.31480",
+                    "abstract": "An evaluation framework for adapting AI agent skills from advanced commercial models to open-weight alternatives within the Pegasus workflow management system. The study assessed 21 open-weight models across 17 workflow tasks, finding performance parity among top models despite significant variation in response times. The best open-weight option achieved 0.76 accuracy compared to Claude's 0.82. The authors identify methodological challenges in agent evaluation within operational environments, demonstrating how evaluation failures can be mistaken for model failures, and derive five iterative improvements to initial skill specifications.",
+                    "tags": ["AI Agents", "Open-Weight Models", "Scientific Workflows", "Evaluation"],
+                    "status": "published"
+                  },
+                  {
                     "id": "pegasusai-studio-2611.13309",
                     "title": "PegasusAI Studio: Legible Cyberinfrastructure and Accountable AI Agents for Scientific Workflows",
                     "authors": ["Komal Thareja", "Mats Rynge", "Berent Aldikacti", "Angelina Ju", "Ian Lumsden", "Anirban Mandal", "Rajiv Mayani", "Kin Wai Ng", "Hamza Safri", "Michael Stealey", "Sai Swaminathan", "Michela Taufer", "Karan Vahi", "Michael Zink", "Ewa Deelman"],
@@ -205,6 +225,7 @@
                     try {
                         let papers = _PAPERS_FB;
                         try { const _r = await fetch('assets/data/papers.json', { cache: 'no-cache' }); const _d = await _r.json(); if (Array.isArray(_d) && _d.length) papers = _d; } catch(_) {};
+                        papers = papers.slice().sort((a, b) => new Date(b.date) - new Date(a.date));
                         list.innerHTML = papers.map((p, i) => {
                             const year = new Date(p.date).toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
                             const authorsStr = p.authors.join(', ');
