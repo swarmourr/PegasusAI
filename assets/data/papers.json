@@ -1,5 +1,17 @@
 [
   {
+    "id": "human-ai-interactions-2610.40006",
+    "title": "Human–AI Interactions as First-Class Data: A Formal Interaction Model and Runtime for Explainable AI Collaboration",
+    "authors": ["Michela Taufer", "Kin Ng", "Ian Lumsden", "Aashish Pandey", "Rajasi Gore", "Angelina Ju", "Sukanya Moudgalya", "Ewa Deelman", "Sai Swaminathan"],
+    "venue": "arXiv",
+    "arxivId": "2610.40006",
+    "date": "2026-10-29",
+    "url": "https://arxiv.org/abs/2610.40006",
+    "abstract": "Proposes treating human-AI interactions as structured data rather than ephemeral exchanges. Introduces HAIDL (Human-AI Interaction Description Language), which captures computational context, user requests, prompt payloads, AI responses, feedback, and problem context as structured metadata. The team developed HAIDL-X, a middleware for JupyterLab that records interactions systematically and analyzes user behavior patterns such as engagement levels, learning personas, and error-handling approaches, enabling reproducible and queryable collaboration analysis.",
+    "tags": ["Human-AI Interaction", "Explainable AI", "JupyterLab", "HAIDL"],
+    "status": "published"
+  },
+  {
     "id": "frontier-model-eval-2611.31480",
     "title": "Evaluating Frontier-Model Agent Skills with Open-Weight Models in a Science Gateway",
     "authors": ["Komal Thareja", "Mats Rynge", "Anirban Mandal", "Ewa Deelman"],
