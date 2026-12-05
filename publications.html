@@ -491,7 +491,12 @@
             if (chevron) chevron.style.transform = open ? '' : 'rotate(180deg)';
         }
         function toggleCite(id) {
-            document.getElementById(id).classList.toggle('hidden');
+            const panel = document.getElementById(id);
+            const btn   = document.getElementById(id + '-btn');
+            const open  = panel.classList.toggle('hidden');
+            if (btn) btn.className = open
+                ? 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-white/10 hover:border-violet-500/40 text-slate-400 hover:text-violet-400 mono text-[10px] tracking-widest uppercase transition-all'
+                : 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-violet-500/40 bg-violet-500/10 text-violet-400 mono text-[10px] tracking-widest uppercase transition-all';
         }
         const _CITE_TABS = ['bibtex','apa','mla','ieee'];
         const _CITE_ACTIVE   = 'px-2.5 py-1 rounded-lg border border-violet-500/40 bg-violet-500/10 text-violet-400 mono text-[9px] tracking-widest uppercase transition-all';
