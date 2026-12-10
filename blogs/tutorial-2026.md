@@ -29,7 +29,7 @@ that works best for you:
 - **Monday, December 14 – 11:00 AM PST**
 - **Wednesday, December 16 – 10:00 AM PST**
 
-**[Register Here](https://forms.gle/z3AtL6fkv58K9JMQA)**
+<a href="https://forms.gle/z3AtL6fkv58K9JMQA" class="md-btn" target="_blank" rel="noopener noreferrer">Register Here →</a>
 
 ## Continued support beyond the tutorial
 

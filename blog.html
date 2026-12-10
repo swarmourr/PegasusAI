@@ -255,6 +255,15 @@
         .md-content strong { color: var(--text-main); opacity: 1; font-weight: 700; }
         .md-content a { color: #38bdf8; text-decoration: underline; }
         body.light-mode .md-content a { color: #0ea5e9; }
+        .md-content a.md-btn {
+            display: inline-flex; align-items: center; gap: 0.4rem;
+            padding: 0.55rem 1.4rem; border-radius: 999px;
+            background: #0ea5e9; color: #fff !important;
+            font-weight: 700; font-size: 0.95rem; text-decoration: none;
+            transition: opacity 0.15s;
+        }
+        .md-content a.md-btn:hover { opacity: 0.85; }
+        body.light-mode .md-content a.md-btn { background: #0284c7; }
         .md-content ul, .md-content ol {
             margin: 1rem 0 1.25rem 1.5rem;
             space-y: 0.5rem;
