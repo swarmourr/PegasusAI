@@ -9,6 +9,13 @@
   </url>
 
   <url>
+    <loc>https://swarmourr.github.io/PegasusAI/events.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://swarmourr.github.io/PegasusAI/blog.html</loc>
     <lastmod>2026-09-10</lastmod>
     <changefreq>weekly</changefreq>

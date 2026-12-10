@@ -35,7 +35,7 @@ that works best for you:
 
 After the tutorial, we can help you get started with your own scientific
 workflows through our office hours, Slack community, and direct email
-support. [Learn more about our support options](SUPPORT_URL).
+support. [Learn more about our support options](mailto:pegasus-support@isi.edu).
 
 Pegasus powers large-scale scientific workflows for researchers around
 the world across HPC systems, cloud environments, and national

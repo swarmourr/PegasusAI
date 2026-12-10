@@ -1,0 +1,58 @@
+[
+  {
+    "id": "studio-tutorial-2026-12-14",
+    "title": "Pegasus AI Studio: Hands-On Tutorial",
+    "subtitle": "Session 1 of 2",
+    "type": "Tutorial",
+    "accent": "sky",
+    "date": "2026-12-14",
+    "time_start": "11:00",
+    "time_end": "12:00",
+    "tz_label": "PST",
+    "timezone": "America/Los_Angeles",
+    "format": "online",
+    "platform": "Zoom",
+    "url": "https://usc.zoom.us/j/92630034683?pwd=21woPRNbax3FbjW8QbDGXInVbUDj4P.1",
+    "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSeV9QkxVwivnRlzxlD-7U_GpGUgKw62Ponm4XHw-e2x4hA-Ug/viewform",
+    "blog_url": "blog.html?post=tutorial-2026",
+    "topics": [
+      "Get started with Pegasus AI Studio",
+      "Leverage AI agents to develop, execute, monitor, and debug scientific workflows",
+      "Run workflows on national cyberinfrastructure and campus computing resources"
+    ],
+    "description": "A hands-on tutorial for researchers interested in using Pegasus AI Studio to develop, execute, and manage scientific workflows. Suitable for new and existing Pegasus users.",
+    "speakers": [
+      {"name": "Mats Rynge", "image": "https://www.isi.edu/wp-content/uploads/headshots/rynge-1.jpg", "url": "https://www.isi.edu/directory/mats-rynge/"},
+      {"name": "Karan Vahi", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcCnnpVa7rPmTUyHw3LNwsTlZQOFZN2vdp6A&s", "url": "https://www.isi.edu/people-vahi/"}
+    ],
+    "status": "upcoming"
+  },
+  {
+    "id": "studio-tutorial-2026-12-16",
+    "title": "Pegasus AI Studio: Hands-On Tutorial",
+    "subtitle": "Session 2 of 2",
+    "type": "Tutorial",
+    "accent": "sky",
+    "date": "2026-12-16",
+    "time_start": "10:00",
+    "time_end": "11:00",
+    "tz_label": "PST",
+    "timezone": "America/Los_Angeles",
+    "format": "online",
+    "platform": "Zoom",
+    "url": "https://usc.zoom.us/j/92630034683?pwd=21woPRNbax3FbjW8QbDGXInVbUDj4P.1",
+    "registration_url": "https://docs.google.com/forms/d/e/1FAIpQLSeV9QkxVwivnRlzxlD-7U_GpGUgKw62Ponm4XHw-e2x4hA-Ug/viewform",
+    "blog_url": "blog.html?post=tutorial-2026",
+    "topics": [
+      "Get started with Pegasus AI Studio",
+      "Leverage AI agents to develop, execute, monitor, and debug scientific workflows",
+      "Run workflows on national cyberinfrastructure and campus computing resources"
+    ],
+    "description": "A hands-on tutorial for researchers interested in using Pegasus AI Studio to develop, execute, and manage scientific workflows. Suitable for new and existing Pegasus users.",
+    "speakers": [
+      {"name": "Mats Rynge", "image": "https://www.isi.edu/wp-content/uploads/headshots/rynge-1.jpg", "url": "https://www.isi.edu/directory/mats-rynge/"},
+      {"name": "Karan Vahi", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcCnnpVa7rPmTUyHw3LNwsTlZQOFZN2vdp6A&s", "url": "https://www.isi.edu/people-vahi/"}
+    ],
+    "status": "upcoming"
+  }
+]

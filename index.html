@@ -993,6 +993,10 @@
         }
         body.light-mode .footer-link { color: #94a3b8; }
         body.light-mode .footer-link:hover { color: #0f172a; }
+        .event-date-block { border-bottom:1px solid var(--ev-border); }
+        @media(min-width:768px) { .event-date-block { border-bottom:none; border-right:1px solid var(--ev-border); } }
+        .ev-session-sep { border-left:1px solid var(--ev-border); }
+        @media(min-width:768px) { .ev-session-sep { border-left:none; border-top:1px solid var(--ev-border); } }
 
         /* Featured workflow card */
         .workflow-featured {
@@ -1037,6 +1041,7 @@
             <a href="#tech"     class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Tech</a>
             <a href="#studio"   class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Studio</a>
             <a href="press.html" class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">In the News</a>
+            <a href="events.html" class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Events</a>
             <a href="blog.html" class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Blog</a>
             <a href="publications.html" class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Research</a>
             <a href="teamsepa.html" class="nav-link px-3 py-2 rounded-lg text-[15px] font-semibold hover:bg-white/5 transition-all">Team</a>
@@ -1072,6 +1077,7 @@
             <a href="#tech"     onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Tech</a>
             <a href="#studio"   onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Studio</a>
             <a href="press.html" onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">In the News</a>
+            <a href="events.html" onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Events</a>
             <a href="blog.html" onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Blog</a>
             <a href="publications.html" onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Research</a>
             <a href="teamsepa.html" onclick="toggleMobileMenu()" class="w-full text-center px-6 py-3 rounded-xl text-base font-semibold text-slate-400 hover:text-white hover:bg-white/5 transition-all">Team</a>
@@ -1454,6 +1460,24 @@
         </div>
     </section>
 
+    <!-- ══ EVENTS ════════════════════════════════════════════════════════ -->
+    <section id="events" class="py-14 border-t" style="background:var(--bg-main);border-color:var(--border-color)">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full mb-6 mono text-[10px] font-bold tracking-[0.2em] uppercase"
+                 style="background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.2);color:#38bdf8">
+                <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span>
+                Upcoming
+            </div>
+            <div class="flex items-end justify-between gap-4 mb-8">
+                <h2 class="text-3xl font-black tracking-tighter text-white">Events & Training</h2>
+                <a href="events.html" class="shrink-0 inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 text-slate-300 text-xs font-semibold hover:border-sky-500/40 hover:text-sky-400 hover:bg-sky-500/[0.06] transition-all duration-200">
+                    View all events <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                </a>
+            </div>
+            <div id="events-grid"></div>
+        </div>
+    </section>
+
     <footer id="contact" class="relative bg-slate-950 border-t border-white/5 overflow-hidden">
 
         <!-- Background glow -->
@@ -1544,6 +1568,7 @@
                         <a href="teamsepa.html"      class="footer-link">Team</a>
                         <a href="blog.html"          class="footer-link text-sky-400/80 hover:text-sky-400">Blog ↗</a>
                         <a href="press.html"         class="footer-link">In the News</a>
+                        <a href="events.html"        class="footer-link">Events</a>
                     </div>
                 </div>
 
@@ -1676,7 +1701,7 @@
         // Scroll spy — highlight active nav section
         (function () {
             const navLinks = document.querySelectorAll('#main-nav .nav-link');
-            const sectionIds = ['about', 'tech', 'studio', 'press'];
+            const sectionIds = ['about', 'tech', 'studio', 'press', 'events'];
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
@@ -1803,6 +1828,91 @@
                     .catch(() => renderNews(_NEWS_FB));
             });
         })();
+
+        // ── Events ──────────────────────────────────────────────────────────
+        const _EVENTS_FB = [
+          { id:'studio-tutorial-2026-12-14', title:'Pegasus AI Studio: Hands-On Tutorial', subtitle:'Session 1 of 2', type:'Tutorial', accent:'sky',
+            date:'2026-12-14', time_start:'11:00', time_end:'12:00', tz_label:'PST',
+            timezone:'America/Los_Angeles', format:'online', platform:'Zoom',
+            url:'https://usc.zoom.us/j/92630034683?pwd=21woPRNbax3FbjW8QbDGXInVbUDj4P.1',
+            registration_url:'https://docs.google.com/forms/d/e/1FAIpQLSeV9QkxVwivnRlzxlD-7U_GpGUgKw62Ponm4XHw-e2x4hA-Ug/viewform',
+            blog_url:'blog.html?post=tutorial-2026',
+            topics:['Get started with Pegasus AI Studio','Leverage AI agents to develop, execute, monitor, and debug scientific workflows','Run workflows on national cyberinfrastructure and campus computing resources'],
+            description:'A hands-on tutorial for researchers interested in using Pegasus AI Studio to develop, execute, and manage scientific workflows.',
+            speakers:[{name:'Mats Rynge',image:'https://www.isi.edu/wp-content/uploads/headshots/rynge-1.jpg',url:'https://www.isi.edu/directory/mats-rynge/'},{name:'Karan Vahi',image:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcCnnpVa7rPmTUyHw3LNwsTlZQOFZN2vdp6A&s',url:'https://www.isi.edu/people-vahi/'}], status:'upcoming' },
+          { id:'studio-tutorial-2026-12-16', title:'Pegasus AI Studio: Hands-On Tutorial', subtitle:'Session 2 of 2', type:'Tutorial', accent:'sky',
+            date:'2026-12-16', time_start:'10:00', time_end:'11:00', tz_label:'PST',
+            timezone:'America/Los_Angeles', format:'online', platform:'Zoom',
+            url:'https://usc.zoom.us/j/92630034683?pwd=21woPRNbax3FbjW8QbDGXInVbUDj4P.1',
+            registration_url:'https://docs.google.com/forms/d/e/1FAIpQLSeV9QkxVwivnRlzxlD-7U_GpGUgKw62Ponm4XHw-e2x4hA-Ug/viewform',
+            blog_url:'blog.html?post=tutorial-2026',
+            topics:['Get started with Pegasus AI Studio','Leverage AI agents to develop, execute, monitor, and debug scientific workflows','Run workflows on national cyberinfrastructure and campus computing resources'],
+            description:'A hands-on tutorial for researchers interested in using Pegasus AI Studio to develop, execute, and manage scientific workflows.',
+            speakers:[{name:'Mats Rynge',image:'https://www.isi.edu/wp-content/uploads/headshots/rynge-1.jpg',url:'https://www.isi.edu/directory/mats-rynge/'},{name:'Karan Vahi',image:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcCnnpVa7rPmTUyHw3LNwsTlZQOFZN2vdp6A&s',url:'https://www.isi.edu/people-vahi/'}], status:'upcoming' }
+        ];
+        const EV_ACCENT = {
+            emerald:{ c:'#34d399', dark:'rgba(52,211,153,0.05)', dateBg:'rgba(52,211,153,0.1)', border:'rgba(52,211,153,0.2)', hover:'rgba(52,211,153,0.4)', btn:'#059669' },
+            sky:    { c:'#38bdf8', dark:'rgba(56,189,248,0.05)', dateBg:'rgba(56,189,248,0.1)', border:'rgba(56,189,248,0.2)', hover:'rgba(56,189,248,0.4)', btn:'#0ea5e9' },
+        };
+        const EV_MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+        let _EV_DATA = [];
+        function _pd(s){const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d);}
+        function _spk(speakers){if(!speakers?.length)return '';return `<div class="flex flex-wrap items-center gap-3 mt-1">${speakers.map(s=>{const name=typeof s==='string'?s:s.name;const img=typeof s==='object'&&s.image?s.image:null;const url=typeof s==='object'&&s.url?s.url:null;const inner=`${img?`<img src="${img}" alt="${name}" class="w-5 h-5 rounded-full object-cover shrink-0 ring-1 ring-white/10">`:''}<span class="text-slate-400 text-sm">${name}</span>`;return url?`<a href="${url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-white transition-colors" style="text-decoration:none">${inner}</a>`:`<span class="inline-flex items-center gap-1.5">${inner}</span>`;}).join('')}</div>`;}
+        function evCountdown(ds){const t=new Date();t.setHours(0,0,0,0);const e=_pd(ds);const d=Math.round((e-t)/86400000);return d<0?null:d===0?'Today':d===1?'Tomorrow':`${d} days away`;}
+                function renderEventsHome(items) {
+            _EV_DATA = items;
+            const grid = document.getElementById('events-grid');
+            if (!grid) return;
+            const today = new Date(); today.setHours(0,0,0,0);
+            const upcoming = items.filter(e => _pd(e.date) >= today);
+            if (!upcoming.length) { grid.innerHTML = '<p class="text-slate-500 text-sm">No upcoming events scheduled.</p>'; return; }
+            const e = upcoming[0];
+            const ac = EV_ACCENT[e.accent] || EV_ACCENT.sky;
+            const cd = evCountdown(e.date);
+            const loc = e.format === 'online' ? e.platform : (e.location || e.format);
+            const sessionBlocks = upcoming.map((s, i) => {
+                const sd = _pd(s.date);
+                return `<div class="${i > 0 ? 'ev-session-sep' : ''} flex-1 flex flex-col items-center justify-center text-center px-6 py-5">
+                    <span class="mono text-[9px] font-bold tracking-widest uppercase mb-1" style="color:${ac.c}">Session ${i+1}</span>
+                    <span class="mono text-[10px] font-bold tracking-[0.2em] uppercase" style="color:${ac.c}">${EV_MONTHS[sd.getMonth()]}</span>
+                    <div class="text-4xl font-black text-white leading-none my-1">${sd.getDate()}</div>
+                    <span class="text-slate-400 text-[11px] font-semibold">${s.time_start} ${s.tz_label}</span>
+                </div>`;
+            }).join('');
+            grid.innerHTML = `
+            <div class="rounded-2xl overflow-hidden" style="--ev-border:${ac.border};border:1px solid ${ac.border};background:${ac.dark}">
+                <div class="flex flex-col md:flex-row">
+                    <div class="event-date-block shrink-0 flex md:flex-col" style="background:${ac.dateBg}">
+                        ${sessionBlocks}
+                    </div>
+                    <div class="flex-1 p-6 flex flex-col gap-4">
+                        <div class="flex items-start justify-between gap-4 flex-wrap">
+                            <div>
+                                <div class="flex items-center gap-2 mb-2 flex-wrap">
+                                    <span class="mono text-[10px] font-bold tracking-widest uppercase px-2.5 py-0.5 rounded-full" style="border:1px solid ${ac.border};color:${ac.c};background:${ac.dateBg}">${e.type}</span>
+                                    <span class="text-slate-500 text-xs">${loc}</span>
+                                </div>
+                                <h3 class="text-xl font-bold text-white leading-snug">${e.title}</h3>
+                                ${_spk(e.speakers)}
+                            </div>
+                            ${cd ? `<span class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold text-slate-400" style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1)"><span class="w-1.5 h-1.5 rounded-full animate-pulse" style="background:${ac.c}"></span>${cd}</span>` : ''}
+                        </div>
+                        ${e.description ? `<p class="text-slate-400 text-sm leading-relaxed">${e.description}</p>` : ''}
+                        ${e.topics?.length && e.blog_url ? `
+                        <a href="${e.blog_url}" class="block rounded-xl p-3 -mx-3 hover:bg-white/5 transition-colors" style="text-decoration:none">
+                            <p class="mono text-[9px] font-bold tracking-[0.2em] uppercase mb-2" style="color:${ac.c}">What you'll learn ↗</p>
+                            <div class="flex flex-col gap-1.5">${e.topics.map(t => `<div class="flex items-start gap-2"><svg class="shrink-0 mt-0.5 w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="${ac.c}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span class="text-slate-400 text-sm">${t}</span></div>`).join('')}</div>
+                        </a>` : ''}
+                        <div class="flex flex-wrap gap-2 pt-1">
+                            ${e.blog_url ? `<a href="${e.blog_url}" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold transition-all hover:opacity-80" style="border:1px solid ${ac.border};color:${ac.c};background:${ac.dark}"><i data-lucide="book-open" class="w-3.5 h-3.5"></i> Learn more</a>` : ''}
+                            ${e.registration_url ? `<a href="${e.registration_url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-white text-sm font-bold transition-all hover:opacity-90" style="background:${ac.btn}"><i data-lucide="user-plus" class="w-3.5 h-3.5"></i> Register <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>` : ''}
+                        </div>
+                    </div>
+                </div>
+            </div>`;
+            lucide.createIcons();
+        }
+        (async function(){let ev=_EVENTS_FB;try{const r=await fetch('assets/data/events.json?v=2');const d=await r.json();if(Array.isArray(d)&&d.length)ev=d;}catch(_){}renderEventsHome(ev);})();
 
         // Initialize theme on load (explicit 'light' or 'dark', default to 'light')
         window.addEventListener('DOMContentLoaded', () => {
