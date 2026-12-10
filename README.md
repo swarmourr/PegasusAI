@@ -150,8 +150,9 @@ Edit [`assets/data/team.json`](assets/data/team.json). Each entry follows this s
 ```
 
 ### Blog posts
-1. Add a Markdown file to `blog/archive/`
-2. Register it in [`assets/data/posts.json`](assets/data/posts.json)
+1. Add a Markdown file (with frontmatter) to `blogs/`
+2. Register it in the `POSTS` array in [`blog.html`](blog.html) — this is what drives the blog listing
+3. Add it to [`assets/data/posts.json`](assets/data/posts.json) and [`sitemap.xml`](sitemap.xml)
 
 ---
 
